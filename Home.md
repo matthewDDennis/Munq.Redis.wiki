@@ -15,6 +15,6 @@ Very simple to use:
 #Command Groups
 Group | Description
 ------|------------
-[Keys](Commands/keys)| Commands that act on objects generically based on Key
+[Keys](key-commands)| Commands that act on objects generically based on Key
 Strings | Commands that act on Redis String objects
 Hash | Commands that act on Redis Hashes
